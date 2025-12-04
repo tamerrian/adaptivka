@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.page {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f0ff, #f0f8e0, #fff8e0);
+}
+.sidebar {
+  width: 60px;
+  background: white;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #999;
+}
+.icon.active {
+  background: #e8f0fe;
+  color: #4285f4;
+}
+.main {
+  flex: 1;
+  padding: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: 24px;
+  color: #333;
+}
+.date {
+  color: #999;
+  font-size: 14px;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.search {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  width: 200px;
+}
+.bell {
+  font-size: 20px;
+  cursor: pointer;
+}
+.avatar-small {
+  width: 40px;
+  height: 40px;
+  background: #000000;
+  border-radius: 50%;
+}
+.gradient-bar {
+  height: 80px;
+  background: linear-gradient(90deg, #a8d8ff, #c8e8c0, #f8f0b0);
+  border-radius: 20px 20px 0 0;
+}
+.card {
+  background: white;
+  border-radius: 0 0 20px 20px;
+  padding: 30px;
+}
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.avatar {
+  width: 70px;
+  height: 70px;
+  background: #000000;
+  border-radius: 50%;
+  background-image: url('https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop');
+  background-size: cover;
+}
+.profile-info h2 {
+  font-size: 18px;
+  color: #333;
+}
+.email {
+  color: #999;
+  font-size: 14px;
+}
+.edit-btn {
+  background: #4285f4;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.form {
+  margin-bottom: 30px;
+}
+.form-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+.form-group {
+  flex: 1;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 14px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #999;
+}
+.email-section h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+.email-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.email-icon {
+  width: 35px;
+  height: 35px;
+  background: #4285f4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.email-item p {
+  color: #333;
+  font-size: 14px;
+}
+.time {
+  color: #999;
+  font-size: 12px;
+}
+.add-email {
+  background: none;
+  border: none;
+  color: #4285f4;
+  cursor: pointer;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .page {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    padding: 10px 20px;
+    justify-content: space-around;
+  }
+  .main {
+    padding: 15px;
+  }
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .header-right {
+    width: 100%;
+    justify-content: center;
+  }
+  .search {
+    flex: 1;
+    max-width: 200px;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .profile-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .profile-info {
+    flex-direction: column;
+  }
+}
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 10px;
+    gap: 10px;
+  }
+  .icon {
+    width: 35px;
+    height: 35px;
+  }
+  .main {
+    padding: 10px;
+  }
+  .header h1 {
+    font-size: 20px;
+  }
+  .card {
+    padding: 20px;
+  }
+  .avatar {
+    width: 60px;
+    height: 60px;
+  }
+  .gradient-bar {
+    height: 60px;
+  }
+  .search {
+    width: 150px;
+  }
+}
